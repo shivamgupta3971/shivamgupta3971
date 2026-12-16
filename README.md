@@ -40,7 +40,7 @@
 <tr>
 <td width="100%">
 
-I'm a **second-year Computer Science and Engineering student, specializing in Artificial Intelligence and Machine Learning**, at Aravali College of Engineering and Management (2024–2028). I build **real-time AI systems** that sit at the intersection of computer vision, large language models, and production-grade full-stack engineering — not toy demos, but end-to-end applications with real UX, real latency constraints, and real inference pipelines.
+I'm a **third-year Computer Science and Engineering student, specializing in Artificial Intelligence and Machine Learning**, at Aravali College of Engineering and Management (2024–2028). I build **real-time AI systems** that sit at the intersection of computer vision, large language models, and production-grade full-stack engineering — not toy demos, but end-to-end applications with real UX, real latency constraints, and real inference pipelines.
 
 My work spans **pose estimation and gesture-driven interfaces**, **LLM-integrated coaching and feedback systems**, and **data visualization tools for high-frequency telemetry**. I care about the engineering discipline behind AI products: low-latency pipelines, clean architecture, and interfaces that make complex models feel effortless to use.
 
